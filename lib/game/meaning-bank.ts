@@ -1,7 +1,7 @@
 import { entryType, type Choice, type Word } from "./types";
 
 // Bump this release when approved candidate content changes.
-export const MEANING_BANK_VERSION = "2026-11-07-v1";
+export const MEANING_BANK_VERSION = "2026-11-27-v1";
 export type MeaningBank = Record<string, ["word" | "extra", string, string, string | null][]>;
 
 export function withMeaningBank(words: Word[], bank: MeaningBank): Word[] {
